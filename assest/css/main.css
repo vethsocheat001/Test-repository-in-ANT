@@ -1,0 +1,345 @@
+@import url('https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+:root {
+  --primary: #0F172A;
+  --primary-hover: #1E293B;
+  --accent: #C5A880;
+  --accent-hover: #B3956D;
+  --dark: #0F172A;
+  --light: #F8F9FA;
+  --body-bg: #FAFBFD;
+  --text-main: #334155;
+  --text-muted: #64748B;
+  --border-color: #E2E8F0;
+  --success: #10B981;
+  --danger: #EF4444;
+  --warning: #F59E0B;
+  --cheat: #8a9ab0;
+  --card-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.04), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+  --card-shadow-hover: 0 20px 30px -10px rgba(15, 23, 42, 0.12), 0 10px 15px -8px rgba(15, 23, 42, 0.08);
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --glass-bg: rgba(255, 255, 255, 0.85);
+  --glass-border: rgba(255, 255, 255, 0.4);
+}
+.cheat{
+  color: var(--cheat) !important;
+}
+.cheats{
+  background-color: var(--cheat) !important;
+}
+.bg-accent{
+  background-color: var(--accent) !important;
+}
+.primary{
+  color: var(--primary) !important;
+}
+.bg-primarys{
+  background-color: var(--primary) !important;
+}
+.primary-hover{
+  color: var(--primary-hover) !important;
+}
+.accent{
+  color: var(--accent) !important;
+}
+.bg-accent{
+  background-color: var(--accent) !important;
+}
+.accent-hover{
+  color: var(--accent-hover) !important;
+}
+.accents:hover{
+  background-color: var(--accent-hover) !important;
+  color: var(--light) !important;
+}
+.dark{
+  color: var(--dark) !important;
+}
+.light{
+  background-color: var(--light) !important;
+}
+.body-bg{
+  background-color: var(--body-bg) !important;
+}
+.text-main{
+  color: var(--text-main) !important;
+}
+.text-muted{
+  color: var(--text-muted) !important;
+}
+.border-color{
+  color: var(--border-color) !important;
+}
+.success{
+  color: var(--success) !important;
+}
+.danger{
+  color: var(--danger) !important;
+}
+.warning{
+  color: var(--warning) !important;
+}
+.card-shadow{
+  color: var(--card-shadow) !important;
+}
+.card-shadow-hover{
+  color: var(--card-shadow-hover) !important;
+}
+.transition{
+  color: var(--transition) !important;
+}
+.glass-bg{
+  color: var(--glass-bg) !important;
+}
+.glass-border{
+  color: var(--glass-border) !important;
+}
+body {
+  font-family: 'Kantumruy Pro', 'Plus Jakarta Sans', sans-serif !important;
+  color: var(--text-main);
+  background-color: var(--body-bg) !important;
+  line-height: 1.6;
+}
+.cart-badge {
+  position: relative;
+  color: var(--dark);
+  font-size: 20px;
+  margin-right: 9px;
+}
+.cart-badge .badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: var(--accent);
+  color: var(--light);
+  font-size: 9px;
+  border-radius: 50%;
+  border: 2px solid var(--border-color);;
+}
+.dropdown-item:hover{
+  color: var(--accent-hover) !important;
+}
+.hero-section {
+  background-image: url(/assest/image/photo-1483985988355-763728e1935b.avif);
+  background-size: cover;
+  background-position: center;
+  height: 70vh;
+  position: relative;
+}
+.hero-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #06012476;
+}
+.hero-section .container {
+  position: relative;
+  z-index: 1;
+}
+.image{
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px 10px 0px 0px;
+  /* transform: scale(1.1);
+  overflow: hidden; */
+}
+.icon-star{
+  font-size: 12px;
+}
+.view{
+  border: 1px solid var(--accent) !important;
+  text-decoration: none;
+  padding: 5px 10px;
+  padding-top: 8px;
+}
+.modal-content{
+  width: 1000px !important;
+}
+.sub-titel{
+  width:300px;
+  height: 100px;
+}
+.modals-img img{
+  width: 300px;
+  height: 350px;
+  object-fit: cover;
+}
+.main-img{
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+footer .bi{
+  margin-top: 15px;
+  padding: 5px 10px;
+  border-radius: 50%;
+}
+footer .bi:hover{
+  background-color: var(--accent-hover) !important;
+}
+.fo-link { 
+  text-decoration: none;
+}
+.fo-link:hover { 
+  color: #d4a827; 
+}
+hr{
+  width: 100%;
+  height: 2px;
+  background-color: #8a9ab0;
+}
+.color{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+.btn-outline-accent {
+  color: var(--dark) !important;
+  border: 1px solid var(--accent) !important;
+}
+.btn-check:checked + .btn-outline-accent {
+  color: #fff;
+  background-color: var(--accent) !important;
+  border-color: var(--accent) !important;
+}
+.hovers:hover{
+  color: var(--accent) !important;
+}
+
+
+
+
+
+
+
+
+/* Wobble To Bottom Right */
+@-webkit-keyframes hvr-wobble-to-bottom-right {
+  16.65% {
+    -webkit-transform: translate(8px, 8px);
+    transform: translate(8px, 8px);
+  }
+  33.3% {
+    -webkit-transform: translate(-6px, -6px);
+    transform: translate(-6px, -6px);
+  }
+  49.95% {
+    -webkit-transform: translate(4px, 4px);
+    transform: translate(4px, 4px);
+  }
+  66.6% {
+    -webkit-transform: translate(-2px, -2px);
+    transform: translate(-2px, -2px);
+  }
+  83.25% {
+    -webkit-transform: translate(1px, 1px);
+    transform: translate(1px, 1px);
+  }
+  100% {
+    -webkit-transform: translate(0, 0);
+    transform: translate(0, 0);
+  }
+}
+@keyframes hvr-wobble-to-bottom-right {
+  16.65% {
+    -webkit-transform: translate(8px, 8px);
+    transform: translate(8px, 8px);
+  }
+  33.3% {
+    -webkit-transform: translate(-6px, -6px);
+    transform: translate(-6px, -6px);
+  }
+  49.95% {
+    -webkit-transform: translate(4px, 4px);
+    transform: translate(4px, 4px);
+  }
+  66.6% {
+    -webkit-transform: translate(-2px, -2px);
+    transform: translate(-2px, -2px);
+  }
+  83.25% {
+    -webkit-transform: translate(1px, 1px);
+    transform: translate(1px, 1px);
+  }
+  100% {
+    -webkit-transform: translate(0, 0);
+    transform: translate(0, 0);
+  }
+}
+.hvr-wobble-to-bottom-right {
+  display: inline-block;
+  vertical-align: middle;
+  -webkit-transform: perspective(1px) translateZ(0);
+  transform: perspective(1px) translateZ(0);
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+}
+.hvr-wobble-to-bottom-right:hover, .hvr-wobble-to-bottom-right:focus, .hvr-wobble-to-bottom-right:active {
+  -webkit-animation-name: hvr-wobble-to-bottom-right;
+  animation-name: hvr-wobble-to-bottom-right;
+  -webkit-animation-duration: 1s;
+  animation-duration: 1s;
+  -webkit-animation-timing-function: ease-in-out;
+  animation-timing-function: ease-in-out;
+  -webkit-animation-iteration-count: 1;
+  animation-iteration-count: 1;
+}
+/* Grow Shadow */
+.hvr-grow-shadow {
+  display: inline-block;
+  vertical-align: middle;
+  -webkit-transform: perspective(1px) translateZ(0);
+  transform: perspective(1px) translateZ(0);
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+  -webkit-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+  -webkit-transition-property: box-shadow, transform;
+  transition-property: box-shadow, transform;
+}
+.hvr-grow-shadow:hover, .hvr-grow-shadow:focus, .hvr-grow-shadow:active {
+  box-shadow: 0 10px 10px -10px rgba(0, 0, 0, 0.5);
+  -webkit-transform: scale(1.9);
+  transform: scale(1.9);
+}
+/* Float Shadow */
+.hvr-float-shadow {
+  display: inline-block;
+  vertical-align: middle;
+  -webkit-transform: perspective(1px) translateZ(0);
+  transform: perspective(1px) translateZ(0);
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+  position: relative;
+  -webkit-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+  -webkit-transition-property: transform;
+  transition-property: transform;
+}
+.hvr-float-shadow:before {
+  pointer-events: none;
+  position: absolute;
+  z-index: -1;
+  content: '';
+  top: 100%;
+  left: 5%;
+  height: 10px;
+  width: 90%;
+  opacity: 0;
+  background: -webkit-radial-gradient(center, ellipse, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0) 80%);
+  background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0) 80%);
+  /* W3C */
+  -webkit-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+  -webkit-transition-property: transform, opacity;
+  transition-property: transform, opacity;
+}
+.hvr-float-shadow:hover, .hvr-float-shadow:focus, .hvr-float-shadow:active {
+  -webkit-transform: translateY(-10px) !important;
+  transform: translateY(-10px) !important;
+  /* move the element up by 5px */
+}
+.hvr-float-shadow:hover:before, .hvr-float-shadow:focus:before, .hvr-float-shadow:active:before {
+  opacity: 1;
+  -webkit-transform: translateY(10px) !important;
+  transform: translateY(10px) !important;
+  /* move the element down by 5px (it will stay in place because it's attached to the element that also moves up 5px) */
+}
